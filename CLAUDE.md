@@ -1,6 +1,6 @@
 # Notas para Claude
 
-- Leé `PROGRESS.md` al empezar. Respondé en castellano rioplatense.
+- Leé `PROGRESS.md` al empezar. Respond in English.
 - Stack: página estática (`web/`) + extensión de Chrome MV3 (`extension/`). Sin servidor.
   La búsqueda corre en el Chrome del usuario (IP argentina); el sandbox no llega a Rappi ni PedidosYa.
 - Para ver datos reales: navegador integrado de la app de escritorio (Rappi anda; PedidosYa
